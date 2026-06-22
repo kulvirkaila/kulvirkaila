@@ -75,11 +75,8 @@ Leading the Acumatica software development team at a full-service ERP and busine
 
 ## 🌐 Connect With Me
 
-- **Email:** kulvir@gmail.com
-- **Phone:** 604-788-1181
 - **LinkedIn:** [linkedin.com/in/kulvir](https://linkedin.com/in/kulvir)
 - **Website:** [kulvir.com](https://www.kulvir.com)
-- **Location:** Surrey, BC, Canada
 
 ---
 
